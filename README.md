@@ -1,35 +1,49 @@
-# E-wallet System — Java Swing Desktop Wallet UI
+# E-wallet System
 
-A modernized Java Swing E-wallet (desktop) application — UI improvements, clearer defaults, and quick setup.
+[![Visit Site](https://img.shields.io/badge/visit-site-16a34a?style=flat-square)](#)
+[![Source](https://img.shields.io/badge/source-code-6b7280?style=flat-square)](#)
+[![GitHub](https://img.shields.io/badge/github-repo-111827?style=flat-square)](https://github.com/atharvachavhan/E-wallet-system)
+[![Report Issue](https://img.shields.io/badge/report-issue-6b7280?style=flat-square)](https://github.com/atharvachavhan/E-wallet-system/issues)
+
+A modern, focused Java Swing E-wallet (desktop) UI — improved colors, clearer defaults and a simple local-first demo.
+
+Why you'll like it
+
+- Clean visual layout for balance, transactions and quick actions
+- Local-first demo: works without a backend (data persisted to local MySQL as provided in setup, or adapt to a local store)
+- Lightweight Swing components designed for quick customization
+
+Key features
+
+- Account signup, login and PIN management
+- Deposit, withdrawal, fast cash and balance enquiry screens
+- Transaction history stored in a simple `bank` table (see `setup_database.sql`)
+- Simple UI assets included under `src/icon`
 
 Quick start
 
-1. Install Java (JDK 8+). On macOS with Homebrew:
+1. Clone
 
-   brew install openjdk
+   git clone https://github.com/atharvachavhan/E-wallet-system.git
+   cd "E-wallet system/E-wallet-system"
 
-2. Build and run from the project root:
+2. Build
 
    javac -d out $(find src -name "*.java")
+
+3. Run
+
    java -cp out ewallet.system.Login
 
-Database setup
+4. Database (optional)
 
-1. Edit `setup_database.sql` if you want a different DB name.
-2. Create the database and tables with:
-
-   mysql -u root -p < setup_database.sql
-
-3. Configure DB connection in `Connn.java` if needed.
+   - Create the database/tables:
+     mysql -u root -p < setup_database.sql
+   - Configure DB connection in `src/ewallet/system/Connn.java` if needed.
 
 Repository
 
 Remote: https://github.com/atharvachavhan/E-wallet-system
-
-Notes
-
-- UI colors and text visibility were improved (foreground/background/caret colors set explicitly).
-- JDateChooser replaced with a plain `JTextField` for DOB to avoid extra dependencies.
 
 Author
 
